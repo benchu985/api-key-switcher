@@ -1,0 +1,11 @@
+{
+    "display_name": "API Key Switcher",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "benchu985",
+    "version": "1.0.0",
+    "description": "在魔法棒菜单中快速切换保存的 API 配置和密钥"
+}
